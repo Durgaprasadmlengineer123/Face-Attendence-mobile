@@ -1,0 +1,7 @@
+streamlit
+deepface
+pillow
+tensorflow
+tf-keras
+opencv-python
+pandas
